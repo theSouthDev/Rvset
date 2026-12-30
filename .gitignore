@@ -1,0 +1,8 @@
+# build outputs and signing material
+module/build/
+test/jvm/out/
+test/jvm/server-out/
+__pycache__/
+*.pyc
+*.iml
+.idea/

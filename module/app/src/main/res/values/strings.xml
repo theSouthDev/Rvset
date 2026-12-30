@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_description">Rvset：基于 MCP 的动态插桩调试模块，支持 Java Hook、Rhino JS 功能脚本、ARM64 原生 Dobby Hook、APK 静态分析与 UI 自动化</string>
+</resources>

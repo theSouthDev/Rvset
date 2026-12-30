@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="432" viewBox="0 0 108 108">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#070D1F"/>
+      <stop offset="0.52" stop-color="#102F8A"/>
+      <stop offset="1" stop-color="#081431"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="82" cy="82" r="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#63E2FF" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#2E7BFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#2E7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="2" y="2" width="104" height="104" rx="24"/>
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <g clip-path="url(#squircle)">
+    <rect x="2" y="2" width="104" height="104" fill="url(#glow)"/>
+    <rect x="2" y="2" width="104" height="54" fill="url(#sheen)"/>
+    <circle cx="77" cy="61" r="6.2" fill="none" stroke="#63E2FF" stroke-opacity="0.24" stroke-width="1.15"/>
+    <circle cx="77" cy="61" r="9.5" fill="none" stroke="#63E2FF" stroke-opacity="0.12" stroke-width="0.9"/>
+    <path d="M36 29 V79" fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M36 29 H56 C66.5 29 72 35 72 43 C72 51 66.5 57 56 57 H36"
+          fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M50 57 C55 63 60 69 64 73"
+          fill="none" stroke="#FFFFFF" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M64 73 C69 79 78 80 83 72 C85 67 82 62 77 61"
+          fill="none" stroke="#63E2FF" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="77" cy="61" r="3.2" fill="#C8FAFF"/>
+    <circle cx="77" cy="61" r="5.2" fill="#63E2FF" fill-opacity="0.22"/>
+    <rect x="2.6" y="2.6" width="102.8" height="102.8" rx="23.5"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="1.2"/>
+  </g>
+</svg>

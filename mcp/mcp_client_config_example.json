@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "rvset": {
+      "command": "python3",
+      "args": ["/path/to/Rvset/mcp/mcp_server.py"],
+      "env": {
+        "RVSET_TOKEN": "",
+        "RVSET_PORTS": "27042-27057"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rvset.hook"
+    android:versionCode="23"
+    android:versionName="0.7.0">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="Rvset"
+        android:description="@string/module_description"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="true"
+        android:extractNativeLibs="true"
+        android:theme="@style/RvsetTheme">
+
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+        <meta-data
+            android:name="xposeddescription"
+            android:value="Rvset：基于 MCP 的动态插桩调试模块，支持 Java Hook、Rhino JS 功能脚本、ARM64 原生 Dobby Hook、APK 静态分析与 UI 自动化" />
+        <meta-data
+            android:name="xposedminversion"
+            android:value="102" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Rvset">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
