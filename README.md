@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="120" height="120" alt="Rvset icon">
+<img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icon.png" width="120" height="120" alt="Rvset icon">
 
 <h1>Rvset</h1>
 
@@ -44,8 +44,22 @@ Claude、Cursor 或者任何支持 MCP 的 Agent 连上来，就能在这个进�
 
 ## 核心能力
 
-| | 能力 | 说明 |
-|---|---|---|
+| 能力 | 说明 |
+|---|---|
+| **MCP 直连** | 每个注入进程自带 Streamable HTTP MCP：`initialize` / `tools/list` / `tools/call` / `ping`，兼容 4 个协议版本；也可走 stdio 桥或抽象 Unix socket |
+| **Java 逆向** | 枚举 APK 全部类名、列出方法/字段、导出类结构、读 APK 拆分与 SHA-256 |
+| **反射调用** | 调用静态 / 实例方法、构造对象、读写静态与实例字段，对象以 `ref` 传递 |
+| **Java Hook** | Hook 任意方法和构造器：参数、`this`、返回值、异常、耗时、调用栈；支持 `override`、`set_args`、Rhino 脚本 |
+| **原生插桩** | ARM64 Dobby 入口插桩，读写 `x0–x7`、读内存/字符串；追踪 8 个 libc 系统调用符号 |
+| **Rhino JS** | enter / leave 两阶段脚本，可改参数、改返回值；脚本插件运行期热加载 |
+| **运行期插件** | 每个脚本单独选目标进程，目标启动时自动加载，Rvset App 不需要挂在后台 |
+| **UI 自动化** | 在进程内操作 View 树：读界面、找控件、点击、输入、返回、启动页面，不依赖无障碍服务 |
+| **事件流** | Hook / Native / 日志事件实时缓冲，轮询、SSE、WebSocket 三种消费方式 |
+| **崩溃诊断** | Java 未捕获异常堆栈、最近日志，以及系统历史退出原因：CRASH / ANR / SIGNALED / LOW_MEMORY 等 |
+| **APK 静态分析** | base / split APK 路径、大小、哈希，分块读取字节给外部反编译工具 |
+| **双传输** | TCP `127.0.0.1:27042–27057`，或抽象 Unix socket `@rvset_<port>`（目标没有 INTERNET 权限也能用） |
+
+---|---|---|
 | 🧩 | **MCP 直连** | 每个注入进程自带 Streamable HTTP MCP：`initialize` / `tools/list` / `tools/call` / `ping`，兼容 4 个协议版本；也可走 stdio 桥或抽象 Unix socket |
 | ☕ | **Java 逆向** | 枚举 APK 全部类名、列出方法/字段、导出类结构、读 APK 拆分与 SHA-256 |
 | 🔧 | **反射调用** | 调用静态 / 实例方法、构造对象、读写静态与实例字段，对象以 `ref` 传递 |
