@@ -1,20 +1,26 @@
 <div align="center">
 
-<img src="docs/icon.svg" width="112" height="112" alt="Rvset icon">
+<img src="docs/icon.svg" width="120" height="120" alt="Rvset icon">
 
-# Rvset
+<h1>Rvset</h1>
 
-**把 AI Agent 直接放进目标 App 里做逆向。**
+<p><b>把 AI Agent 直接放进目标 App 里做逆向。</b></p>
 
-LSPosed 动态插桩 + 进程内 MCP 服务器 · Android ARM64 · libxposed API 102
+<p><sub>LSPosed 动态插桩 + 进程内 MCP 服务器 &nbsp;·&nbsp; Android ARM64 &nbsp;·&nbsp; libxposed API 102</sub></p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-0a84ff?style=flat-square)](LICENSE)
-[![Platform: Android ARM64](https://img.shields.io/badge/Platform-Android%20ARM64-30d158?style=flat-square)](#已知限制)
-[![LSPosed: API 102](https://img.shields.io/badge/LSPosed-API%20102-5e5ce6?style=flat-square)](#安装与启用)
-[![MCP: Streamable HTTP](https://img.shields.io/badge/MCP-Streamable%20HTTP-ff9f0a?style=flat-square)](#mcp-接入)
-[![Tools: 46](https://img.shields.io/badge/Tools-46-64d2ff?style=flat-square)](#mcp-工具46-个)
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-0a84ff?style=flat-square" alt="License: MIT"></a>
+  <a href="docs/manual.md#已知限制"><img src="https://img.shields.io/badge/Platform-Android%20ARM64-30d158?style=flat-square" alt="Platform: Android ARM64"></a>
+  <a href="docs/manual.md#安装--启用"><img src="https://img.shields.io/badge/LSPosed-API%20102-5e5ce6?style=flat-square" alt="LSPosed API 102"></a>
+  <a href="docs/manual.md#直接连接-mcp无需桥进程"><img src="https://img.shields.io/badge/MCP-Streamable%20HTTP-ff9f0a?style=flat-square" alt="MCP Streamable HTTP"></a>
+  <a href="#mcp-工具46-个"><img src="https://img.shields.io/badge/Tools-46-64d2ff?style=flat-square" alt="46 MCP tools"></a>
+</p>
 
-[快速开始](#快速开始) · [MCP 工具](#mcp-工具46-个) · [完整手册](docs/manual.md)
+<a href="#快速开始"><b>快速开始</b></a> &nbsp;·&nbsp;
+<a href="#核心能力">核心能力</a> &nbsp;·&nbsp;
+<a href="#架构">架构</a> &nbsp;·&nbsp;
+<a href="#mcp-工具46-个">MCP 工具</a> &nbsp;·&nbsp;
+<a href="docs/manual.md">完整手册</a>
 
 </div>
 
