@@ -62,22 +62,22 @@ Claude、Cursor 或者任何支持 MCP 的 Agent 连上来，就能在这个进�
 
 ## 核心能力
 
-| | 能力 | 说明 |
-|:--:|---|---|
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/mcp.png" width="22" height="22" alt=""> | **MCP 直连** | 每个注入进程自带 Streamable HTTP MCP：`initialize` / `tools/list` / `tools/call` / `ping`，兼容 4 个协议版本；也可走 stdio 桥或抽象 Unix socket |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/java.png" width="22" height="22" alt=""> | **Java 逆向** | 枚举 APK 全部类名、列出方法/字段、导出类结构、读 APK 拆分与 SHA-256 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/reflect.png" width="22" height="22" alt=""> | **反射调用** | 调用静态 / 实例方法、构造对象、读写静态与实例字段，对象以 `ref` 传递 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/hook.png" width="22" height="22" alt=""> | **Java Hook** | Hook 任意方法和构造器：参数、`this`、返回值、异常、耗时、调用栈；支持 `override`、`set_args`、Rhino 脚本 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/native.png" width="22" height="22" alt=""> | **原生插桩** | ARM64 Dobby 入口插桩，读写 `x0–x7`、读内存/字符串；追踪 8 个 libc 系统调用符号 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/rhino.png" width="22" height="22" alt=""> | **Rhino JS** | enter / leave 两阶段脚本，可改参数、改返回值；脚本插件运行期热加载 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/plugin.png" width="22" height="22" alt=""> | **运行期插件** | 每个脚本单独选目标进程，目标启动时自动加载，Rvset App 不需要挂在后台 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/ui.png" width="22" height="22" alt=""> | **UI 自动化** | 在进程内操作 View 树：读界面、找控件、点击、输入、返回、启动页面，不依赖无障碍服务 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/events.png" width="22" height="22" alt=""> | **事件流** | Hook / Native / 日志事件实时缓冲，轮询、SSE、WebSocket 三种消费方式 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/crash.png" width="22" height="22" alt=""> | **崩溃诊断** | Java 未捕获异常堆栈、最近日志，以及系统历史退出原因：CRASH / ANR / SIGNALED / LOW_MEMORY 等 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/apk.png" width="22" height="22" alt=""> | **APK 静态分析** | base / split APK 路径、大小、哈希，分块读取字节给外部反编译工具 |
-| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/transport.png" width="22" height="22" alt=""> | **双传输** | TCP `127.0.0.1:27042–27057`，或抽象 Unix socket `@rvset_<port>`（目标没有 INTERNET 权限也能用） |
+| 能力 | 说明 |
+|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/mcp.png" width="22" height="22" align="absmiddle" alt=""> **MCP 直连** | 每个注入进程自带 Streamable HTTP MCP：`initialize` / `tools/list` / `tools/call` / `ping`，兼容 4 个协议版本；也可走 stdio 桥或抽象 Unix socket |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/java.png" width="22" height="22" align="absmiddle" alt=""> **Java 逆向** | 枚举 APK 全部类名、列出方法/字段、导出类结构、读 APK 拆分与 SHA-256 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/reflect.png" width="22" height="22" align="absmiddle" alt=""> **反射调用** | 调用静态 / 实例方法、构造对象、读写静态与实例字段，对象以 `ref` 传递 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/hook.png" width="22" height="22" align="absmiddle" alt=""> **Java Hook** | Hook 任意方法和构造器：参数、`this`、返回值、异常、耗时、调用栈；支持 `override`、`set_args`、Rhino 脚本 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/native.png" width="22" height="22" align="absmiddle" alt=""> **原生插桩** | ARM64 Dobby 入口插桩，读写 `x0–x7`、读内存/字符串；追踪 8 个 libc 系统调用符号 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/rhino.png" width="22" height="22" align="absmiddle" alt=""> **Rhino JS** | enter / leave 两阶段脚本，可改参数、改返回值；脚本插件运行期热加载 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/plugin.png" width="22" height="22" align="absmiddle" alt=""> **运行期插件** | 每个脚本单独选目标进程，目标启动时自动加载，Rvset App 不需要挂在后台 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/ui.png" width="22" height="22" align="absmiddle" alt=""> **UI 自动化** | 在进程内操作 View 树：读界面、找控件、点击、输入、返回、启动页面，不依赖无障碍服务 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/events.png" width="22" height="22" align="absmiddle" alt=""> **事件流** | Hook / Native / 日志事件实时缓冲，轮询、SSE、WebSocket 三种消费方式 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/crash.png" width="22" height="22" align="absmiddle" alt=""> **崩溃诊断** | Java 未捕获异常堆栈、最近日志，以及系统历史退出原因：CRASH / ANR / SIGNALED / LOW_MEMORY 等 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/apk.png" width="22" height="22" align="absmiddle" alt=""> **APK 静态分析** | base / split APK 路径、大小、哈希，分块读取字节给外部反编译工具 |
+| <img src="https://cdn.jsdelivr.net/gh/theSouthDev/Rvset@main/docs/icons/transport.png" width="22" height="22" align="absmiddle" alt=""> **双传输** | TCP `127.0.0.1:27042–27057`，或抽象 Unix socket `@rvset_<port>`（目标没有 INTERNET 权限也能用） |
 
-> 上面这 12 个图标不是 emoji，也不是哪个图标库，是本仓库 [`tools/make_readme_icons.py`](tools/make_readme_icons.py) 用 24×24 线条手绘出来、再光栅化成 48×48 PNG 的（源文件在 [`docs/icons/`](docs/icons/)）。
+> 上面这 12 个图标不是 emoji，也不是哪个图标库：`tools/make_readme_icons.py` 用 24×24 线条手绘、再光栅化成 48×48 PNG，源文件在 [`docs/icons/`](docs/icons/)。
 
 ---
 
