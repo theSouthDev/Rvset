@@ -26,6 +26,24 @@
 
 ---
 
+## 下载
+
+| 方式 | 文件 | 说明 |
+|---|---|---|
+| **GitHub Releases** | [最新版 APK](https://github.com/theSouthDev/Rvset/releases/latest) | 直接下载安装包，附 SHA-256 校验值 |
+| 仓库内直链 | [`dist/Rvset-0.7.0.apk`](dist/Rvset-0.7.0.apk) | 当前版本 0.7.0，872 KB，已用 apksigner 签名（v1 + v2） |
+
+```text
+文件名       Rvset-0.7.0.apk
+包名         com.rvset.hook
+versionCode  23 / versionName 0.7.0
+SHA-256      dd00e393d01fc7788f1e5532590989ce6cb3d03308a2f20954cb55163a5bc94e
+```
+
+> 0.7.0 起包名是 `com.rvset.hook`（新的应用 ID）：装完要在 LSPosed 里重新启用 Rvset、重新勾选作用域；旧包名的模块先卸载，避免重复注入。
+
+---
+
 ## 这是什么
 
 **Rvset** 是一个 LSPosed 模块，也是一个 **MCP 服务器**。
